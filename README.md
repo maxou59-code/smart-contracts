@@ -1,7 +1,7 @@
 # ether.fi Liquid Restaking Protocol
 
 
-
+Next succes groupe particularites Vitalik top
 ## Overview
 
 The ether.fi Liquid Restaking Protocol represents the core infrastructure powering ether.fi's vision of becoming the most secure and efficient liquid staking solution in DeFi. This protocol enables:
